@@ -157,9 +157,3 @@ The Node file API rejects pre-aborted calls before output work, and active abort
 ```sh
 mac-ocr --format jsonl large-docs/*.pdf > results.jsonl   # memory-bounded, one line per page
 ```
-
-**HTTP with auth/POST/cookies** — `mac-ocr` only does simple GET; fetch upstream and pipe:
-
-```sh
-curl -H "Authorization: Bearer $TOKEN" https://api.example.com/img | mac-ocr -
-```
